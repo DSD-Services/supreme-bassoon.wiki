@@ -11,18 +11,18 @@
   - **Role-Based Authentication:** Ensures that clients can only access their own data, such as scheduled appointments and service history. 
   - **Data Integration:** Data is pulled from the backend and displayed in a convenient layout, displaying only the information that clients need to view.
 
-## 2. User Account Management 
+## 2. Service Parts Management
+
+## 3. Email notifications
+
+## 4. Technician dashboard
+
+## 5. Admin dashboard
+
+## 6. User Account Management 
 **User perspective:** Users can view and edit their account including their address and contact information. They can also easily change their password when needed.
 
 **Technical perspective:**
 - **Authentication & Security:** Role-based authentication and row-level security allow users to access and modify only their own data securely.
 - **Real-Time Updates:** Any changes made to user information are updated in the backend and displayed in real time.
 - **Password Reset:** Users can securely reset their password via an email link.
-
-## 2. Technician dashboard
-
-## 3. Admin dashboard
-
-## 4. Service Parts Management
-
-## 5. Email notifications
