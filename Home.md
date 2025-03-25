@@ -1,5 +1,6 @@
 # Introduction to the DSD Services Platform
 
+### Table of Contents
 - [What is the DSD Services platform?](#what-is-the-dsd-services-platform)
 - [What problems does the DSD Services Platform solve?](#what-problems-does-the-dsd-services-platform-solve)
 - [How does the DSD Services Platform accomplish its goals?](#how-does-the-dsd-services-platform-accomplish-its-goals)
