@@ -2,14 +2,14 @@
 
 ### Table of Contents
 
-1. [Client Appointment Scheduling, Dashboard, and Account](#1-client-appointment-scheduling-dashboard-and-account)
+1. [Client Appointment Scheduling and Dashboard](#1-client-appointment-scheduling-dashboard)
 2. [Service Parts Management](#2-service-parts-management)
 3. [Email Notifications](#3-email-notifications)
 4. [Technician Dashboard](#4-technician-dashboard)
 5. [Admin Dashboard](#5-admin-dashboard)
 6. [User Account Management](#6-user-account-management)
 
-## 1. Client Appointment Scheduling, Dashboard, and Account
+## 1. Client Appointment Scheduling and Dashboard
 **User perspective:**
 - **Scheduling:** Clients can register, log in, and easily schedule appointments directly through the platform. If clients miss a required field, they will receive an error notification to help them complete the form. Upon completing the scheduling process, they will receive a confirmation.
 - **Dashboard:** Once logged in, clients can access a personalized dashboard where they can view upcoming appointments, click a button to easily schedule a new appointment, and review service history.
