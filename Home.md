@@ -1,5 +1,10 @@
 # Introduction to the DSD Services Platform
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/0a4ae364-3319-46c0-bd12-3a8e6cb7a7c6" 
+       alt="DSD Services logo" width="250">
+</div>
+
 ### Table of Contents
 - [What is the DSD Services platform?](#what-is-the-dsd-services-platform)
 - [What problems does the DSD Services Platform solve?](#what-problems-does-the-dsd-services-platform-solve)
