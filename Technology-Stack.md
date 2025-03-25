@@ -4,8 +4,11 @@
 - TypeScript
 - Supabase
 - PostgreSQL
+- Nodemailer
 - React Hook Form
 - Zod
 - Tailwind CSS
 - Framer Motion
+- Luxon
+- FullCalendar
 
