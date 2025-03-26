@@ -29,7 +29,7 @@
 
 **Technical perspective:**
 - Work order data is stored in a **relational database**, which tracks parts assigned to each work order. This data is displayed on both technician and admin dashboards with real-time updates.
-- When a particular service is selected, the parts and quantities needed for that service are predetermined. When the work order is booked, the parts inventory is checked for those parts and quantities. The parts and quantities available are added to the "Reserved Parts" table. If some of the quantities of those reserved parts are 0 or are less than the needed quantities, then they will get added to the "Missing Parts" table that alerts technicians and admins about the missing inventory.
+- When a particular service is selected, the parts and quantities needed for that service are predetermined. When the work order is booked, the parts inventory is checked for those parts and quantities. The parts and quantities available are added to the **"Reserved Parts"** table along with the work order id for later reference. If some of the quantities of those reserved parts are 0 or are less than the needed quantities, then they will get added to the **"Missing Parts"** table that alerts technicians and admins about the missing inventory associated with that specific order.
 - **Role-based authentication** ensures that only authorized users (technicians or admins) can access relevant parts data, while only admins can access and modify the inventory.
 - **Email notifications** are triggered by the backend when work orders are placed and inventory levels for specific parts need to be restocked. These notifications help ensure that technicians and admins stay informed about any missing parts and can take action accordingly.
 
