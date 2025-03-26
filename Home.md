@@ -29,9 +29,9 @@ Technicians in the electrical, HVAC, and plumbing industries have a lot to keep 
 
 DSD Services helps by automating parts tracking for each service. When a technician is assigned a work order, the system:
 
-✅ **Pre-determines** the parts needed for the job based on the service type.  
-✅ **Checks the company's inventory** to see if all required parts are available.  
-✅ **Alerts the technician** if any parts are missing so they can pick them up before heading to the job site.
+☑️ **Pre-determines** the parts needed for the job based on the service type.  
+☑️ **Checks the company's inventory** to see if all required parts are available.  
+☑️ **Alerts the technician** if any parts are missing so they can pick them up before heading to the job site.
 
 
 ## How does the DSD Services platform accomplish its goals?
