@@ -13,7 +13,7 @@ The platform is designed for three types of users: **Clients, Technicians, and A
 
 ## Admin Management & Oversight
 <div align="center">
-    <img src="https://i.imgur.com/cE4saAC.png" alt="Admin Management Screenshot" width="500px">
+    <img src="https://i.imgur.com/cE4saAC.png" alt="Admin Management Screenshot" width="400px">
 </div>  
 
 <br>
@@ -37,8 +37,8 @@ Admins are sent restock alert emails when parts are unavailable for a scheduled 
 
 ## Technician Dashboard & Work Order Management
 <div align="center">
-    <img src="https://imgur.com/K2hQ3n8.png" alt="Technician Account Screenshot" width="500px"> &nbsp;&nbsp;&nbsp;
-    <img src="https://imgur.com/b5FQkuQ.png" alt="Technician Work Order Screenshot" width="500px">
+    <img src="https://imgur.com/K2hQ3n8.png" alt="Technician Account Screenshot" width="400px"> &nbsp;&nbsp;&nbsp;
+    <img src="https://imgur.com/b5FQkuQ.png" alt="Technician Work Order Screenshot" width="400px">
 </div>
 
 <br>
@@ -56,8 +56,8 @@ Technicians can access their dashboard to manage daily operations, including:
 
 ## Client Appointment Scheduling
 <div align="center">
-    <img src="https://imgur.com/PqeS06R.png" alt="Landing page screenshot" width="500px"> &nbsp;&nbsp;&nbsp;
-    <img src="https://imgur.com/gBU4S3j.png" alt="Appointment scheduling screenshot" width="500px">
+    <img src="https://imgur.com/PqeS06R.png" alt="Landing page screenshot" width="400px"> &nbsp;&nbsp;&nbsp;
+    <img src="https://imgur.com/gBU4S3j.png" alt="Appointment scheduling screenshot" width="400px">
 </div>
 <br>
 Clients are able to: 
