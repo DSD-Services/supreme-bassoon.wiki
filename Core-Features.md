@@ -9,6 +9,8 @@
 5. [Admin Dashboard](#5-admin-dashboard)
 6. [User Account Management](#6-user-account-management)
 
+***
+
 ## 1. Client Appointment Scheduling and Dashboard
 **User perspective:**
 - **Scheduling:** Clients can register, log in, and easily schedule appointments directly through the platform. If clients miss a required field, they will receive an error notification to help them complete the form. Upon completing the scheduling process, they will receive a confirmation.
@@ -22,6 +24,8 @@
   - **Role-Based Authentication:** Ensures that clients can only access their own data, such as scheduled appointments and service history. 
   - **Data Integration:** Data is pulled from the backend and displayed in a convenient layout, displaying only the information that clients need to view.
 
+***
+
 ## 2. Service Parts Management
 **User perspective:**
 - **Technician:** Technicians receive notifications about parts needed for work orders, which they can view on their dashboards.  Technicians can view work order cards on their dashboards, with an icon indicator showing when a work order has missing parts. When a work order is expanded, technicians can see a list of all parts required for the service, along with how many parts have been reserved from inventory.
@@ -33,6 +37,8 @@
 - **Role-based authentication** ensures that only authorized users (technicians or admins) can access relevant parts data, while only admins can access and modify the inventory.
 - **Email notifications** are triggered by the backend when work orders are placed and inventory levels for specific parts need to be restocked. These notifications help ensure that technicians and admins stay informed about any missing parts and can take action accordingly.
 
+***
+
 ## 3. Email Notifications
 **User perspective:**
 - **Client:** Clients receive email confirmations when they successfully schedule an appointment.
@@ -40,6 +46,8 @@
 - **Admin:** Admins receive email alerts when parts need to be restocked in the inventory.
 
 **Technical perspective:** Email notifications are triggered by the backend whenever certain actions take place—such as a work order being placed, an appointment being scheduled, or parts needing to be restocked. These notifications ensure that all parties stay informed and can take any necessary further steps.
+
+***
 
 ## 4. Technician Dashboard
 **User perspective:** 
@@ -50,6 +58,8 @@
 - Work order data is filtered and displayed based on the technician's assigned tasks. Role-based authentication ensures that technicians only have access to their own work orders and job details.
 - The "Additional Notes" section allows technicians to provide feedback or instructions for the client. These notes are updated in real time and made visible to the client through the platform.
 - The dashboard integrates with a calendar that pulls appointment data from the backend, displaying the technician's schedule, including appointments, breaks, and working hours. Technicians can interact with individual appointments to access more detailed job information.
+
+***
 
 ## 5. Admin Dashboard
 **User perspective:** Admins can view, create, update and delete:
@@ -66,6 +76,8 @@
 - Admins can filter work orders by technician, and can search for specific parts in the inventory.
 - Role-based authentication ensures that only users with admin privileges can access these management functions.
 - The data for departments, service types, technicians, clients, parts inventory, and work orders are stored in a relational database, with real-time synchronization and updates reflected across the platform.
+
+***
 
 ## 6. User Account Management 
 **User perspective:** Users can view and edit their account including their address and contact information. They can also easily change their password when needed.
