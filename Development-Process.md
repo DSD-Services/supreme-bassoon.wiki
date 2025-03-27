@@ -4,7 +4,6 @@ In the early planning stages, our team identified the key problems to solve and 
 
 ### Table of Contents
 
-- [Introduction: The DSD Services Platform Development Process](#the-dsd-services-platform-development-process)
 - [High-Level and Detailed Designs Using Mermaid](#high-level-and-detailed-designs-using-mermaid)
 - [Backend Planning – Defining API Routes & CRUD Actions](#backend-planning--defining-api-routes--crud-actions)
 - [Mapping Out the Application Flow Chart on Miro](#mapping-out-the-application-flow-chart-on-miro)
