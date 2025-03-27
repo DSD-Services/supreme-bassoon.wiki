@@ -5,10 +5,13 @@
        alt="DSD Services logo" width="250">
 </div>
 
+
 ### Table of Contents
 - [What is the DSD Services platform?](#what-is-the-dsd-services-platform)
 - [What problems does the DSD Services Platform solve?](#what-problems-does-the-dsd-services-platform-solve)
 - [How does the DSD Services Platform accomplish its goals?](#how-does-the-dsd-services-platform-accomplish-its-goals)
+
+***
 
 
 ## What is the DSD Services platform?
@@ -22,6 +25,8 @@ Key features include:
 
 By keeping scheduling, inventory, and communication in sync, DSD Services helps the business operate more efficiently and avoid service delays due to missing parts.
 
+***
+
 
 ## What problems does the DSD Services platform solve?
 Technicians in the electrical, HVAC, and plumbing industries have a lot to keep track of—appointments, required parts, and unexpected inventory shortages can easily lead to delays. In automating this process, the DSD Services platform **reduces errors, prevents last-minute delays, and ensures technicians arrive at their service appointments fully prepared**.
@@ -33,6 +38,8 @@ DSD Services helps by automating parts tracking for each service. When a technic
 ☑️ **Checks the company's inventory** to see if all required parts are available.  
 ☑️ **Alerts the technician** if any parts are missing so they can pick them up before heading to the job site.
 
+
+***
 
 ## How does the DSD Services platform accomplish its goals?
 DSD Services accomplishes its goals through a structured, data-driven system that seamlessly manages operations and keeps everything in sync:
