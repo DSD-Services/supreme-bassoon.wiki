@@ -12,6 +12,12 @@ The platform is designed for three types of users: **Clients, Technicians, and A
 ***
 
 ## Admin Management & Oversight
+<div align="center">
+    <img src="https://i.imgur.com/cE4saAC.png" alt="Admin Management Screenshot" width="500px">
+</div>  
+
+<br>
+
 Admins oversee the platform's operations, managing key elements such as:
 
 - Departments & Service Types – Organizing services offered and their related workflows.
@@ -30,6 +36,12 @@ Admins are sent restock alert emails when parts are unavailable for a scheduled 
 ***
 
 ## Technician Dashboard & Work Order Management
+<div align="center">
+    <img src="https://imgur.com/K2hQ3n8.png" alt="Technician Account Screenshot" width="500px"> &nbsp;&nbsp;&nbsp;
+    <img src="https://imgur.com/b5FQkuQ.png" alt="Technician Work Order Screenshot" width="500px">
+</div>
+
+<br>
 
 Technicians can access their dashboard to manage daily operations, including:
 
@@ -43,6 +55,21 @@ Technicians can access their dashboard to manage daily operations, including:
 ***
 
 ## Client Appointment Scheduling
-Clients can schedule appointments, track service progress, view appointment notes from technicians or admins, and receive email notifications about their work orders.  
+<div align="center">
+    <img src="https://imgur.com/PqeS06R.png" alt="Landing page screenshot" width="500px"> &nbsp;&nbsp;&nbsp;
+    <img src="https://imgur.com/gBU4S3j.png" alt="Appointment scheduling screenshot" width="500px">
+</div>
+<br>
+Clients are able to: 
+
+- Schedule appointments
+
+- Track upcoming and past appointments
+
+- View appointment notes from technicians or admins
+
+- Receive email notifications about their work orders 
+
+<p></p><br>
 
 https://github.com/user-attachments/assets/0bf4c9d4-7e40-486d-90b9-29b2c9ab4b24
