@@ -6,9 +6,9 @@
 - PostgreSQL
 - Nodemailer
 - React Hook Form
+- FullCalendar
 - Zod
 - Tailwind CSS
 - Framer Motion
 - Luxon
-- FullCalendar
 
