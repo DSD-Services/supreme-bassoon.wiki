@@ -16,7 +16,7 @@ In the early planning stages, our team identified the key problems to solve and 
 ***
 
 
-## High Level and More Detailed Designs Using Mermaid:  
+## High Level and Detailed Designs Using Mermaid:  
 <img width="732" alt="Screenshot 2025-03-26 at 7 52 26 PM" src="https://github.com/user-attachments/assets/b5349a57-c71d-45b6-b761-aeab479594f6" />
 <img width="716" alt="Screenshot 2025-03-26 at 7 52 39 PM" src="https://github.com/user-attachments/assets/aa69fae2-474e-4e19-b7ba-33ae92ec1f4f" />
 
