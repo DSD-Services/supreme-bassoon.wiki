@@ -13,8 +13,8 @@
 
 ## 1. Client Appointment Scheduling and Dashboard
 **User perspective:**
-- **Scheduling:** Clients can register, log in, and easily schedule appointments directly through the platform. If clients miss a required field, they will receive an error notification to help them complete the form. Upon completing the scheduling process, they will receive a confirmation.
-- **Dashboard:** Once logged in, clients can access a personalized dashboard where they can view upcoming appointments, click a button to easily schedule a new appointment, and review service history.
+- **Scheduling:** Clients can register, log in, and easily schedule appointments directly through the platform. If clients miss a required field, they will receive an error notification to help them complete the form. After submitting their appointment request, clients receive an email confirmation with the appointment details.
+- **Dashboard:** Logged in clients can view a personalized dashboard where they can see upcoming and even past appointments, expand details about those appointments, and click a button to schedule a new appointment.
   
 **Technical perspective:**  
 - **Scheduling:** 
@@ -28,36 +28,39 @@
 
 ## 2. Service Parts Management
 **User perspective:**
-- **Technician:** Technicians receive notifications about parts needed for work orders, which they can view on their dashboards.  Technicians can view work order cards on their dashboards, with an icon indicator showing when a work order has missing parts. When a work order is expanded, technicians can see a list of all parts required for the service, along with how many parts have been reserved from inventory.
-- **Admin:** Admins can add new service types and link specific parts and quantities to each service type. Additionally, **admins are notified via email** when there are missing parts for a work order, triggering an alert to restock those parts.
+- **Technician:** Technicians receive notifications about parts needed for work orders, which they can view on their dashboards.  Technicians can view work order cards on their dashboards, with an icon indicator showing when a work order has missing parts. When technicians expand a work order, they can view details about the appointment, including client contact information, the service type, the parts required for the service compared to the quantity of those parts that were reserved from the company inventory and indicators that parts are missing so they can be picked up prior to the appointment.
+- **Admin:** Admins have control over service types where they can add new services and link specific parts and quantities needed to each service type. Additionally, **admins are notified via email** when there are missing parts for a work order, triggering an alert to restock those parts.
 
 **Technical perspective:**
 - Work order data is stored in a **relational database**, which tracks parts assigned to each work order. This data is displayed on both technician and admin dashboards with real-time updates.
 - When a particular service is selected, the parts and quantities needed for that service are predetermined. When the work order is booked, the parts inventory is checked for those parts and quantities. The parts and quantities available are added to the **"Reserved Parts"** table along with the work order id for later reference. If some of the quantities of those reserved parts are 0 or are less than the needed quantities, then they will get added to the **"Missing Parts"** table that alerts technicians and admins about the missing inventory associated with that specific order.
-- **Role-based authentication** ensures that only authorized users (technicians or admins) can access relevant parts data, while only admins can access and modify the inventory.
-- **Email notifications** are triggered by the backend when work orders are placed and inventory levels for specific parts need to be restocked. These notifications help ensure that technicians and admins stay informed about any missing parts and can take action accordingly.
-
+- **Role-based authentication** ensures that only authorized technicians can access parts data relevant to their scheduled work orders, while authorized admins are the only users with access to view and modify the inventory.
+- When work orders are placed, the service type parts are checked against the existing inventory. Using the required parts and quantities, those parts are added to a "reserved parts" table for that specific work order. If any parts in the existing inventory are out of stock or have fewer in quantity than needed, those parts and quantities are added to the "missing parts" table with the work order id. Once these processes have completed, email notifications are triggered to send technicians the required parts for the work order, the quantities needed, reserved and missing if applicable. Admins also receive emails when there are any missing parts for a work order so they can restock missing parts.
 ***
 
 ## 3. Email Notifications
 **User perspective:**
-- **Client:** Clients receive email confirmations when they successfully schedule an appointment.
-- **Technician:** Technicians receive email notifications after a work order is placed, detailing the service type and parts needed, as well as any missing parts that must be picked up prior to the job.
-- **Admin:** Admins receive email alerts when parts need to be restocked in the inventory.
+- **Client:** Clients receive email notifications confirming their scheduled appointment details.
+- **Technician:** Once a work order has been placed, technicians also receive email confirmation with details about the service, client contact information, and the parts needed, reserved and potentially missing from the inventory. This allows them to plan ahead and pick up any missing parts prior to the job.
+- **Admin:** Admins receive emails when any scheduled work orders have missing parts. They are provided details about the parts including the name, quantity and part manufacturer.
 
-**Technical perspective:** Email notifications are triggered by the backend whenever certain actions take place—such as a work order being placed, an appointment being scheduled, or parts needing to be restocked. These notifications ensure that all parties stay informed and can take any necessary further steps.
+**Technical perspective:** As clients submit their appointment requests, the backend processes the data to check the needed parts against the existing inventory and determining what content to render to each respective user. Technicians will receive details about the appointment and the parts needed, reserved or missing while Admins will receive details about parts that are out of stock. Each user is provided data to which only they should have access.
 
 ***
 
 ## 4. Technician Dashboard
 **User perspective:** 
-- The dashboard provides a personalized overview of upcoming and today's work orders, filtered by the date.
-- Technicians can view detailed work order information, including the service type, required parts, and the parts reserved for their appointment. The work orders also display client information, such as their name, contact details, and any job-specific notes provided by the client. Technicians can edit the "Appointment notes" section to add updates or comments, which will be visible to the client.
+- The technician dashbard displays personalized work orders for each respective technician. They are separated by date including sections for "Today's Appointments" and "Upcoming Appointments". Each work order card provides the summary information and when clicked displays more details including client contact information and parts needed for the service type and their status (reserved/missing).
+- Within the expanded work order card, technicians can also edit "Appointment notes" which can send a message viewable by the client in case there is a specific message they need to send prior to the appointment.
+- Technicians can view any "Job Details" provided by clients giving explanations or context to the upcoming appointment.
+- Technicians also can view their schedule showing their work days, work hours, breaks, and scheduled appointments.
 
 **Technical perspective:**
-- Work order data is filtered and displayed based on the technician's assigned tasks. Role-based authentication ensures that technicians only have access to their own work orders and job details.
-- The "Additional Notes" section allows technicians to provide feedback or instructions for the client. These notes are updated in real time and made visible to the client through the platform.
-- The dashboard integrates with a calendar that pulls appointment data from the backend, displaying the technician's schedule, including appointments, breaks, and working hours. Technicians can interact with individual appointments to access more detailed job information.
+- Technicians are only able to access appointments that are assigned to them. There are various indicators that work orders have missing parts which is instantly viewable and has a tooltip available when hovered. 
+- Even though technicians receive emails for each work order, the dashboard provides one centralized location for all of the work order information that they would potentially need.
+- If clients provide "Job Details" when booking their appointment, the technicians will see it conditionally displayed on the work order card.
+- The "Additional Notes" area allows technicians to communicate directly with the client by updating text that could communicate further instructions or making notes after an appointment. A note is added to this section reminding technicians that the content is visible to clients.
+- A calendar integrates technician data visually displaying the days and hours the technician is available. Algorithms generate break events which are displayed on each scheduled work day. Work orders assigned to the corresponding technician are displayed on a weekly time grid that can be switched to a day view. This calendar can show appointments within the past 30 days and for the next 30 days. When a technician clicks on a scheduled break or appointment, they can click on that event. A modal appears showing an "Appointment Summary" where they can see general details about each scheduled event.
 
 ***
 
