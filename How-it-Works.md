@@ -1,6 +1,6 @@
 # How the DSD Services Platform Works
 
-The platform is designed for three types of users: **Clients, Technicians, and Admins**. Each user group has access to specific features, information, and notifications tailored to their role. All users can log in, update their account information, change their password, and access their personalized dashboard.
+The platform is designed for three different types of users including Admins, Technicians, and Clients. Each user group can access specific data and notifications that are modified depending on their role. All users can log in, update their account information, change their password, and access their personalized dashboard.
 
 ***
 
@@ -24,9 +24,9 @@ Admins oversee the platform's operations, managing key elements such as:
 
 - Clients – Maintaining client accounts, appointments, and service history.
 
-- Technicians – Assigning work orders, managing schedules, and tracking availability.
+- Technicians – Adding or removing technicians, setting availability and break times, and editing account information.
 
-- Work Orders – Overseeing job assignments, tracking progress, and ensuring service completion.
+- Work Orders – Overseeing work orders business-wide, filtering work orders by technician, and keeping track of progress.
 
 - Parts Inventory – Monitoring stock levels and receiving restock notifications when parts are missing from an order.
 
