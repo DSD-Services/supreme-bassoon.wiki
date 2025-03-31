@@ -19,8 +19,8 @@ The DSD Services platform is a business management app designed for a local elec
 
 Key features include:
 
-- Clients can register, log in, and schedule or track their appointments.  
-- Technicians can log in to view upcoming work orders, check required parts, and see if any items are missing from inventory. They also receive email notifications listing the parts they need and any that must be picked up.  
+- Clients can register, log in, schedule new appointments, and track their upcoming and past appointments. 
+- Technicians can log in to view upcoming work orders, see parts and quantities reserved for each work order, and see if any items are missing for upcoming appointments. They also receive email notifications listing the parts they need and any that must be picked up.  
 - Admins have full control over managing technicians, clients, work orders, inventory, departments, and service types. They receive automated restock alerts when inventory items run out.  
 
 By keeping scheduling, inventory, and communication in sync, DSD Services helps the business operate more efficiently and avoid service delays due to missing parts.
@@ -29,7 +29,7 @@ By keeping scheduling, inventory, and communication in sync, DSD Services helps 
 
 
 ## What problems does the DSD Services platform solve?
-Businesses in the electrical, HVAC and plumbing industries have a lot to keep track of. From booking client appointments, sending notifications, tracking inventory, and knowing what parts are needed for various services, there is a lot to manage. The DSD Services platform helps by automating these tasks to allow for more flexibility and communication between clients, technicians, and business admins. 
+Businesses in the electrical, HVAC and plumbing industries have a lot of items to manage. From booking client appointments, sending notifications, tracking inventory, and knowing what parts are needed for various services, there is a lot to manage. The DSD Services platform helps by automating these tasks to allow for more flexibility and communication between clients, technicians, and business admins. 
 
 - Clients can book appointments directly within the platform selecting the service type they need, allowing more flexibility and saving office staff time dealing with booking.
 - Admins can easily manage all parts of the business, including technician schedules, service types offered, parts and their quantities needed for each service type, and the overall parts inventory.
