@@ -41,7 +41,7 @@ Businesses in the electrical, HVAC and plumbing industries have a lot of items t
 ## How does the DSD Services platform accomplish its goals?
 DSD Services accomplishes its goals through a structured, data-driven system that seamlessly manages operations and keeps everything in sync:
 
-🗄 **A relational database** stores information about the departments, service types, parts and quantities needed for those service types, technicians, clients, and parts inventory.
-🔐 **Role-based authentication** ensures that all users can view and modify only the information that they have permission to access or change.
-🔄 **Automated backend processes** check inventory against parts needed for work orders and trigger notifications to technicians about parts that are reserved. If parts are missing, technicians are notified of the quantities needed and admins are alerted to restock those specific parts.
+🗄 **A relational database** stores information about the departments, service types, parts and quantities needed for those service types, technicians, clients, and parts inventory.  
+🔐 **Role-based authentication** ensures that all users can view and modify only the information that they have permission to access or change.  
+🔄 **Automated backend processes** check inventory against parts needed for work orders and trigger notifications to technicians about parts that are reserved. If parts are missing, technicians are notified of the quantities needed and admins are alerted to restock those specific parts.  
 📩 **Email notifications** are sent to confirm client appointment information, alert technicians about required parts, and notify admins of inventory shortages.
