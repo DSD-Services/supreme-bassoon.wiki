@@ -29,7 +29,7 @@ By keeping scheduling, inventory, and communication in sync, DSD Services helps 
 
 
 ## What problems does the DSD Services platform solve?
-Businesses in the electrical, HVAC and plumbing industries have a lot of items to manage. From booking client appointments, sending notifications, tracking inventory, and knowing what parts are needed for various services, there is a lot to manage. The DSD Services platform helps by automating these tasks to allow for more flexibility and communication between clients, technicians, and business admins. 
+Businesses in the electrical, HVAC and plumbing industries have a lot of items to manage. The DSD Services platform helps by managing booking client appointments, sending notifications, tracking inventory, and knowing what parts are needed for various services all in one location. This allows for better organization management and more flexibility and communication between clients, technicians, and business admins. 
 
 - Clients can book appointments directly within the platform selecting the service type they need, allowing more flexibility and saving office staff time dealing with booking.
 - Admins can easily manage all parts of the business, including technician schedules, service types offered, parts and their quantities needed for each service type, and the overall parts inventory.
